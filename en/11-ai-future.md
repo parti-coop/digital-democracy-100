@@ -72,7 +72,7 @@ Public forums where citizens themselves surface and debate the questions that ar
 ✅ Implemented
 {: .label .label-green }
 
-An attempt that combines AI with the model of connecting two citizens of the most differing views for in-depth one-on-one dialogue. On the one-on-one dialogue methodology Parti has refined through Star Talk and Korea Talks, it designs a digital dialogue model where — using AI — more citizens can participate free of constraints of time and space. In the Ministry of Unification's "AI Platform-Based Social Dialogue" project, Parti leads the design of this model as the only citizen-collaboration platform organization.
+An attempt that combines AI with the model of connecting two citizens of the most differing views for in-depth one-on-one dialogue. On the one-on-one dialogue methodology Parti has refined through Star Talk and Korea Talks, it designs a digital dialogue model where — using AI — more citizens can participate free of constraints of time and space. In the Ministry of Unification's "AI Platform-Based Social Dialogue" project, Parti led the design of this model as the only citizen-collaboration platform organization; the project was completed in 2026.
 
 ### 6. AI-Based Public Deliberation Model
 
@@ -92,6 +92,8 @@ When Parti uses AI as a tool for the citizen square, its features sort into two 
 - **Deliberation-Assistance System** — helps citizens, at large scale, understand one another's perspectives and develop the discussion step by step.
 
 Even AI features that look scattered become clear once placed under these two branches. In either case, AI stays in a place that assists citizens' judgment rather than replacing it.
+
+The features in this branch are also listed as cases in the [Democratic AI Observatory](https://democratic-ai.peacecode.net/en/#cases) run by PeaceCode. The observatory marks cases that use AI as a tool for democracy as “AI for democracy” and looks at who owns, decides on and benefits from those tools along the “tool’s three axes”.
 
 **Opinion-Assistance System** — features that help individual citizens develop their own opinions and express them more clearly.
 
@@ -120,6 +122,8 @@ A feature that provides the proposal at the starting point of a debate as both a
 
 A feature that uses AI to classify, summarize, and extract category patterns from thousands to tens of thousands of citizen opinions, enabling citizens themselves to identify agendas. It now runs as **Chorus**, a five-stage human-in-the-loop agenda-discovery platform that combines automated AI classification (NLP, topic modeling, document embeddings) with qualitative intervention by human facilitators — algorithms cluster opinions, human facilitators refine them in context, and the results feed back into the public square for further discussion and learning. The final agenda is confirmed by citizens and facilitators, never by the algorithm alone. Representative cases include the Presidential Committee for National Cohesion's "National Cohesion for All," where over 4,215 citizen proposals were sorted into 6 areas, and "Ten Million Connections," where 788 citizen opinions were organized into 9 areas — with the analysis results feeding back into expert review, citizen panel deliberation, and policy development. The direction is AI assisting citizen deliberation, not AI making verdicts. (Covered in detail in Category 5, Governance; the limits and boundaries of this feature are addressed in item 18.)
 
+→ [Case in the Democratic AI Observatory](https://democratic-ai.peacecode.net/en/#case-257)
+
 ### 10. Trustworthy Deliberation Summary Reports
 
 ⬜ Future Direction
@@ -134,12 +138,16 @@ A feature that organizes citizens' deliberation — expressed through debate, vo
 
 Parti's Campaigns platform moderates hate speech and violating content according to its terms of service and code of conduct, and an AI layer that automatically detects posted content — suggesting revisions to the author or alerting operators — is in operation. A case of AI assisting the safety of large-scale dialogue. Final responsibility for any judgment still rests with people, and citizens can request correction of the result.
 
+→ [Case in the Democratic AI Observatory](https://democratic-ai.peacecode.net/en/#case-259)
+
 ### 12. Fact-Checking Chatbot — Misinformation Detection & Verification
 
 ✅ Implemented
 {: .label .label-green }
 
 A chatbot that verifies claims during public dialogue, drawing on facts that have already been verified and secured. It helps citizens hold their own grounds for judgment before false information spreads. Next steps include extending it to flag suspected misinformation at the moment of writing — with trustworthy sources provided alongside — and linking it with the after-the-fact tracking and verification of disinformation (item 14). (Also covered in Category 4, Fact-Check.)
+
+→ [Case in the Democratic AI Observatory](https://democratic-ai.peacecode.net/en/#case-258)
 
 ### 13. AI-Assisted Fact-Checking
 

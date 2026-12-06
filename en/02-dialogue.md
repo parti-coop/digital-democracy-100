@@ -121,6 +121,8 @@ Parti's unique deliberative program that matches citizens with the most differin
 
 [Korea Talks](https://talks.campaigns.do/goals/parti-talks){: .btn .btn-outline .fs-3 }
 
+→ [Case in the Democratic AI Observatory](https://democratic-ai.peacecode.net/en/#case-256)
+
 ### 11. Policy Battle
 
 ✅ Implemented

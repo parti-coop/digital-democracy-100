@@ -121,6 +121,8 @@ nav_order: 2
 
 [한국의 대화](https://talks.campaigns.do/goals/parti-talks){: .btn .btn-outline .fs-3 }
 
+→ [민주적 AI 관측소의 사례](https://democratic-ai.peacecode.net/#case-256)
+
 ### 11. 정책배틀
 
 ✅ 구현 완료
