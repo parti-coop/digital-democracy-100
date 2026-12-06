@@ -49,14 +49,21 @@ A structured process where proposals are deliberated through citizen discussion,
 
 Automatic classification, summarization, and category-pattern extraction by AI from thousands to tens of thousands of citizen opinions. Goes beyond simple majority vote and enables citizens themselves to identify agendas — a new stage of governance. AI analysis results are then verified through expert review, citizen panel deliberation, and voting before becoming confirmed agendas that flow into substantive social dialogue.
 
-### 4. Citizen Assemblies & Citizen Panels
+### 4. Advanced AI Opinion Classification & Synthesis
+
+🔧 In Progress
+{: .label .label-yellow }
+
+Further development of current AI analysis tools — extending beyond agenda-finding to automatic identification and visualization of points of citizen agreement and divergence. Letting citizens see immediately where their own opinions sit in the larger conversation.
+
+### 5. Citizen Assemblies & Citizen Panels
 
 ✅ Implemented
 {: .label .label-green }
 
 Tools for running citizen representatives — selected by lottery or recruitment — through in-depth policy deliberation. Supports random sortition, panel workshops, drafting consensus statements, and announcing results.
 
-### 5. Citizen Voting & Policy Decision
+### 6. Citizen Voting & Policy Decision
 
 ✅ Implemented
 {: .label .label-green }
@@ -65,14 +72,14 @@ A system for citizens to directly decide on deliberated proposals through voting
 
 [Parti Townhall](https://townhall.kr){: .btn .btn-outline .fs-3 }
 
-### 6. Policy-Implementation Tracking
+### 7. Policy-Implementation Tracking
 
 ✅ Implemented
 {: .label .label-green }
 
 A feature allowing citizens to follow the full journey from proposal to policy. Review·examination·decision·implementation stages are visually displayed, with progress and institutional responses transparently shown.
 
-### 7. Operations Guide & Checklist System
+### 8. Operations Guide & Checklist System
 
 ✅ Implemented
 {: .label .label-green }
@@ -83,7 +90,7 @@ An operations guide and checklist that institutions adopting a citizen-collabora
 
 [DemosX Guide](https://demosx.org){: .btn .btn-outline .fs-3 }
 
-### 8. An Open Model and Operating Guide
+### 9. An Open Model and Operating Guide
 
 ✅ Implemented
 {: .label .label-green }
@@ -92,7 +99,7 @@ An operations guide and checklist that institutions adopting a citizen-collabora
 
 The DemosX model was first released in 2017, as open source and an open guide, through Parti's collaboration with the Seoul Metropolitan Government. Openness alone gave no way to share maintenance costs, and small organizations that wanted to adopt it had no technical staff to build it themselves, so Parti later moved it to a service. What is open today is the DemosX guide, drawn from 200+ public forums; Mixon is the solution for building a platform along that guide. Institutions don't need to start from scratch — they can adopt a validated model and adapt it to their own context. The conviction that the citizens' square belongs to citizens, carried forward by opening the model and the know-how.
 
-### 9. Citizen Policy Lab
+### 10. Citizen Policy Lab
 
 ✅ Implemented
 {: .label .label-green }
@@ -108,7 +115,7 @@ A program that takes an agenda — proposed by citizens, or raised by a region o
 
 Citizen-collaboration platforms operated on DemosX in Korea.
 
-### 10. Democracy Seoul / Sangsangdaero Seoul
+### 11. Democracy Seoul / Sangsangdaero Seoul
 
 ✅ Implemented
 {: .label .label-green }
@@ -117,14 +124,14 @@ The Seoul Metropolitan Government's citizen-collaboration platform. Parti led th
 
 [Sangsangdaero Seoul](https://idea.seoul.go.kr){: .btn .btn-outline .fs-3 }
 
-### 11. Gwanghwamun 1st Avenue / Policy Dialogue Forum
+### 12. Gwanghwamun 1st Avenue / Policy Dialogue Forum
 
 ✅ Implemented
 {: .label .label-green }
 
 The Ministry of the Interior and Safety's whole-of-government citizen-participation platform. Parti has operated the Open Dialogue Forum since 2021, which evolved into the Policy Dialogue Forum — a cross-government public square where citizens and government deliberate together on rapidly changing social issues.
 
-### 12. National Cohesion Platform
+### 13. National Cohesion Platform
 
 ✅ Implemented
 {: .label .label-green }
@@ -133,7 +140,7 @@ The Presidential Committee for National Cohesion's citizen-participation platfor
 
 [National Cohesion Platform](https://cohesion.or.kr){: .btn .btn-outline .fs-3 }
 
-### 13. Ten Million Connections
+### 14. Ten Million Connections
 
 ✅ Implemented
 {: .label .label-green }
@@ -142,7 +149,7 @@ An online public square where citizens dream together about the world to build a
 
 [Ten Million Connections Report](https://talk.bisang1203.net/pages/10million-connections-report2){: .btn .btn-outline .fs-3 }
 
-### 14. Climate Citizens' Assembly
+### 15. Climate Citizens' Assembly
 
 ✅ Implemented
 {: .label .label-green }
@@ -151,7 +158,7 @@ A citizens' assembly and public deliberation project for amending the Carbon Neu
 
 [Climate Citizens' Assembly](https://talks.campaigns.do/goals/climate-public-deliberation){: .btn .btn-outline .fs-3 }
 
-### 15. AI Democracy Citizen Dialogue
+### 16. AI Democracy Citizen Dialogue
 
 ✅ Implemented
 {: .label .label-green }
@@ -160,14 +167,14 @@ A public forum where citizens themselves ask and talk through the question of de
 
 [AI Democracy Citizen Questions](https://talks.campaigns.do/goals/aidemocracy){: .btn .btn-outline .fs-3 }
 
-### 16. AI Democracy Citizen Lab
+### 17. AI Democracy Citizen Lab
 
 ✅ Implemented
 {: .label .label-green }
 
 A space where citizens and workers work hands-on with AI to generate ideas. Through the "AI Ideathon for Workers and Workplaces," citizens experiment directly with how they might use and reshape AI as it enters workplaces and daily life. A full citizens' assembly in the proper sense is treated as a future direction in Category 11, AI & Future Technology.
 
-### 17. Korea Talks (Hankyoreh × Parti)
+### 18. Korea Talks (Hankyoreh × Parti)
 
 ✅ Implemented
 {: .label .label-green }
@@ -178,14 +185,14 @@ A social-conflict-resolution dialogue program jointly operated by Hankyoreh (Kor
 
 [Korea Talks](https://talks.campaigns.do/goals/parti-talks){: .btn .btn-outline .fs-3 }
 
-### 18. Seoul Education Communication Square
+### 19. Seoul Education Communication Square
 
 ✅ Implemented
 {: .label .label-green }
 
 The Seoul Office of Education's citizen-collaboration platform. An open participation space where students, parents, teachers, and citizens can share opinions and propose ideas on Seoul's education policy.
 
-### 19. Regional Citizen-Collaboration Platforms
+### 20. Regional Citizen-Collaboration Platforms
 
 ✅ Implemented
 {: .label .label-green }
@@ -200,13 +207,6 @@ Platforms operated in partnership with local governments and regional communitie
 {: .text-delta }
 
 The next leap for citizen governance.
-
-### 20. Advanced AI Opinion Classification & Synthesis
-
-🔧 In Progress
-{: .label .label-yellow }
-
-Further development of current AI analysis tools — extending beyond agenda-finding to automatic identification and visualization of points of citizen agreement and divergence. Letting citizens see immediately where their own opinions sit in the larger conversation.
 
 ### 21. Blockchain-Verified Citizen Decision-Making
 
