@@ -21,14 +21,14 @@ A Decade in Review · 10년의 기록
 
 [한국어로 보기](./ko/){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [Read in English](./en/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
-[日本語で読む（草稿）](./ja/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[日本語で読む（作業中）](./ja/){: .btn .fs-5 .mb-4 .mb-md-0 .mr-2 }
 [閱讀正體中文版](https://pro.mashbean.net/parti-digital-democracy-100/){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 正體中文(Traditional Chinese)판은 시빅해커 Mashbean(黃豆泥)이 영문판을 옮겨 만든 독립 번역·리믹스 판입니다. CC BY 4.0에 따라 제작되었으며, 빠띠가 직접 관리하지는 않습니다.
 
 The 正體中文 (Traditional Chinese) edition is an independent translation and remix by Mashbean (黃豆泥), derived from the English version under CC BY 4.0. It is not maintained by Parti.
 
-일본어판은 빠띠가 한국어판을 옮겨 둔 초안입니다. 정본은 한국어·영어판이며, 일본어판은 차례로 다듬어 갑니다. · 日本語版はパッティが韓国語版から訳した草稿です。正本は韓国語版・英語版で、日本語版は順次整えていきます。
+일본어판은 빠띠가 한국어판을 옮기고 있는 작업 중인 판입니다. 정본은 한국어판이며, 일본어판은 차례로 다듬어 갑니다. · 日本語版はパッティが韓国語版から訳している作業中の版です。正本は韓国語版で、日本語版は順次整えていきます。
 
 ---
 

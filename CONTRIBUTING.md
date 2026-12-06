@@ -26,7 +26,7 @@
 
 이 문서는 한·영 병기입니다. `ko/`와 `en/`의 같은 파일을 **항상 한 쌍으로** 수정해 주세요. 한쪽만 바뀌면 두 언어 버전이 어긋납니다.
 
-`ja/`의 일본어판은 한국어판을 옮긴 초안(2026-12-06 번역)입니다. 정본은 한국어·영어판입니다. 한·영을 고친 뒤 일본어판도 맞춰 주시면 좋고, 어렵다면 PR에 「일본어판 미반영」이라고 적어 주세요. 빠띠는 일본어로 「パッティ」라고 적습니다.
+`ja/`의 일본어판은 한국어판을 옮기고 있는 작업 중인 판(2026-12-06 번역)입니다. 정본은 한국어판입니다. 한·영을 고친 뒤 일본어판도 맞춰 주시면 좋고, 어렵다면 PR에 「일본어판 미반영」이라고 적어 주세요. 빠띠는 일본어로 「パッティ」라고 적습니다.
 
 ### 2. 한 일과 계획을 구분합니다
 
@@ -66,7 +66,7 @@ digital-democracy-100/
 ├── index.md                 # 메인 랜딩 페이지 (한·영 병기, 개수 표 포함)
 ├── ko/                      # 한국어 페이지 (index.md + 01~11)
 ├── en/                      # 영어 페이지 (index.md + 01~11)
-├── ja/                      # 일본어 초안 페이지 (index.md + 01~11)
+├── ja/                      # 일본어 페이지, 작업 중 (index.md + 01~11)
 ├── _config.yml              # Jekyll & Just the Docs 설정
 └── CONTRIBUTING.md
 ```
@@ -107,7 +107,7 @@ This is a **living document** that records the features and programs of digital 
 
 This document is bilingual. Always edit the matching files in `ko/` and `en/` **as a pair**. Changing only one side leaves the two language versions out of sync.
 
-The Japanese pages in `ja/` are a draft translated from the Korean edition (2026-12-06). Korean and English remain the canonical editions. After editing ko/en, please update `ja/` too if you can; otherwise note "Japanese not updated" in the PR. In Japanese, Parti is written 「パッティ」.
+The Japanese pages in `ja/` are a work in progress, translated from the Korean edition (2026-12-06). The Korean edition is canonical. After editing ko/en, please update `ja/` too if you can; otherwise note "Japanese not updated" in the PR. In Japanese, Parti is written 「パッティ」.
 
 ### 2. Distinguish what is done from what is planned
 
@@ -147,7 +147,7 @@ digital-democracy-100/
 ├── index.md                 # Main landing page (bilingual, includes count table)
 ├── ko/                      # Korean pages (index.md + 01–11)
 ├── en/                      # English pages (index.md + 01–11)
-├── ja/                      # Japanese draft pages (index.md + 01–11)
+├── ja/                      # Japanese pages, work in progress (index.md + 01–11)
 ├── _config.yml              # Jekyll & Just the Docs configuration
 └── CONTRIBUTING.md
 ```

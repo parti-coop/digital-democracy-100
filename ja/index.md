@@ -12,7 +12,7 @@ permalink: /ja/
 10年の記録
 {: .fs-6 .fw-300 }
 
-この日本語版は初稿です（2026年12月6日、韓国語版から翻訳）。正本は韓国語版と英語版で、内容はそちらが先に更新されます。訳語や表記の誤りは [GitHub Issues](https://github.com/parti-coop/digital-democracy-100/issues/new) でお知らせください。
+この日本語版は作業中です（2026年12月6日、韓国語版から翻訳）。正本は韓国語版で、内容は韓国語版が先に更新されます。訳語や表記の誤りは [GitHub Issues](https://github.com/parti-coop/digital-democracy-100/issues/new) でお知らせください。
 {: .note }
 
 ---
