@@ -126,8 +126,8 @@ A feature that uses AI to classify, summarize, and extract category patterns fro
 
 ### 10. Trustworthy Deliberation Summary Reports
 
-⬜ Future Direction
-{: .label }
+🔧 In Progress
+{: .label .label-yellow }
 
 A feature that organizes citizens' deliberation — expressed through debate, voting, and campaigns — into public reports that respect both the trend of majority opinion and minority opinions. AI is used, but a human review process is always required to produce a summary that can be trusted. The opinion-analysis results of item 9 are already being compiled into reports; the task is to advance these into a form anyone can verify. (Part of the same Deliberation-Assistance family as "AI Discussion Summary" in Category 2, Public Forums.)
 

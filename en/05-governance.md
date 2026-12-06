@@ -203,8 +203,8 @@ The next leap for citizen governance.
 
 ### 20. Advanced AI Opinion Classification & Synthesis
 
-⬜ Future Direction
-{: .label }
+🔧 In Progress
+{: .label .label-yellow }
 
 Further development of current AI analysis tools — extending beyond agenda-finding to automatic identification and visualization of points of citizen agreement and divergence. Letting citizens see immediately where their own opinions sit in the larger conversation.
 

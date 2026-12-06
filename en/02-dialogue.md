@@ -185,8 +185,8 @@ A module that attaches evidence, sources, and counter-arguments to claims in a h
 
 ### 18. AI Discussion Summary
 
-⬜ Future Direction
-{: .label }
+🔧 In Progress
+{: .label .label-yellow }
 
 Automatic summarization of key arguments, points of agreement, and contested issues from long discussions, shared with participants. Ensures participation cost does not grow with discussion volume. (Part of the same Deliberation-Assistance family as "Trustworthy Deliberation Summary Reports" in Category 11, AI & Future Technology.)
 
