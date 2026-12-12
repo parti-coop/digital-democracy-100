@@ -79,6 +79,11 @@ A format for final decisions where votes are only finalized when participants cl
 
 Fully anonymous voting where neither staff nor the organizer can see individual results.
 
+**Partner — Vocdoni (Spain/Switzerland, nonprofit)**
+An open-source, end-to-end verifiable and anonymous online voting protocol, so that no one has to take the result on trust. Started in Barcelona in 2018, it provides secret ballots and verifiable results for associations, party primaries and shareholder meetings; the nonprofit Vocdoni Association in Switzerland stewards the code and protocol development.
+
+→ [Vocdoni](https://vocdoni.io)
+
 ## 9. Electronic Signatures
 
 ✅ Implemented
