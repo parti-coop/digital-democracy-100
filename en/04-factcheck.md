@@ -114,6 +114,11 @@ The next challenges in the age of disinformation.
 
 A system that tracks how disinformation is created, what paths it travels along, and how it mutates across communities. A proactive response model that goes beyond after-the-fact verification to identify disinformation propagation paths in advance and alert citizens. 
 
+**Partner — SimPPL "Arbiter" (international, nonprofit)**
+An AI tool that extracts claims from public posts across social platforms, groups similar ones, and tracks how narratives emerge and peak. Newsrooms and fact-checkers such as Deutsche Welle (Germany), Chequeado (Argentina) and Rappler (Philippines) use it.
+
+→ [Arbiter](https://arbiter.simppl.org) · [SimPPL](https://simppl.org)
+
 ### 10. AI-Assisted Fact-Checking
 
 ⬜ Future Direction
