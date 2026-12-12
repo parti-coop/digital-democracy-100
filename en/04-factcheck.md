@@ -126,6 +126,11 @@ An AI tool that extracts claims from public posts across social platforms, group
 
 AI tools that assist fact-checkers in their verification work. AI automates evidence search, source verification, and similar-case recommendations, reducing the workload of citizen fact-checkers. The direction is AI assisting citizens' verdicts, not AI making verdicts. (Also covered in Category 11, AI & Future Technology.)
 
+**Partner — Cyberette (Netherlands)**
+A media forensics AI that detects deepfakes, voice clones and manipulated images, video and text, and explains what was changed, where and how. It also checks file metadata and C2PA content credentials. Founded in Amsterdam in 2024, it serves governments, media and businesses.
+
+→ [Cyberette](https://cyberette.ai)
+
 ### 11. Fact-Check Impact Tracking
 
 ⬜ Future Direction
