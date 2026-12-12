@@ -40,6 +40,11 @@ A basic public forum where anyone can post proposals and engage through reaction
 
 [Example: e-Forest Citizen Platform](https://epforest.kr/1/proposal/list){: .btn .btn-outline .fs-3 }
 
+**Partner — Liquitous "Liqlid" (Japan)**
+A citizen-participation platform for consensus building, built around the idea of "talk it through, then decide firmly." It links theme-based idea proposals, collaborative refinement of draft plans and opinion surveys in one flow, and uses AI to analyse the input and connect it to policy. It is used by many Japanese local governments, including Kamakura, Kyoto and Shiga Prefecture, and by government bodies in Indonesia.
+
+→ [Liquitous](https://liquitous.com)
+
 ### 3. News Comments
 
 ✅ Implemented
