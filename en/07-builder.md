@@ -47,6 +47,11 @@ A membership system supporting sign-up, information management, permission setti
 
 A system that handles campaign support, organizational support, recurring donations, and one-time giving on a single platform. Designed so that a citizen's participation in a campaign can flow naturally into support.
 
+**Partner — NETivism "netiCRM" (Taiwan, social enterprise)**
+A nonprofit CRM from NETivism ("Internet for Activism"), a Taiwanese social enterprise that since 2009 has worked to close the digital divide for nonprofits through open source. Derived from CiviCRM, it brings online fundraising, event registration, membership management and email/newsletters together, and its code is released under AGPL-3.0. Users include Amnesty International Taiwan.
+
+→ [netiCRM](https://github.com/NETivism/netiCRM)
+
 ### 4. Email & Newsletter Delivery
 
 ✅ Implemented
