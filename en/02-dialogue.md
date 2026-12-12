@@ -195,6 +195,19 @@ A module that attaches evidence, sources, and counter-arguments to claims in a h
 
 Automatic summarization of key arguments, points of agreement, and contested issues from long discussions, shared with participants. Ensures participation cost does not grow with discussion volume. (Part of the same Deliberation-Assistance family as "Trustworthy Deliberation Summary Reports" in Category 11, AI & Future Technology.)
 
+
+### 19. Censorship-Resistant Public Sphere — Distributed Storage & Federated Publishing
+
+⬜ Future Direction
+{: .label }
+
+A function that stores writing and discussion in a distributed way rather than on a single company's server, and also publishes it to the federated social web (the Fediverse), so that citizens' records and public debate survive blocking, censorship or platform shutdown.
+
+**Partner — Matters (Taiwan/international)**
+An open-source publishing and discussion platform founded by journalists, editors and engineers. It stores articles on IPFS, aims for censorship-resistant community governance, and has more than 280,000 registered users. It is also building a gateway so that Fediverse users on Mastodon and elsewhere can read and reply to Matters' long-form articles.
+
+→ [Matters](https://matters.town)
+
 ---
 
 [← English Home](/en/){: .btn .btn-outline }
